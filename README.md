@@ -2,6 +2,8 @@
 
 **A working paper, archived in public.**
 
+**Author:** dan · Fujian Agriculture and Forestry University
+
 This repository holds the current text, the Chinese original, the glossary, and the record of revisions. It is an archive rather than a project: there is no code, no dataset, and no roadmap. The paper is a piece of theoretical work on money, written slowly and out of curiosity.
 
 ## What the paper argues
