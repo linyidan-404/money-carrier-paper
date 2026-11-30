@@ -10,7 +10,7 @@ version: "1.0"
 date-released: "2026-11-28"
 license: "other"
 license-url: "LICENSE"
-repository-code: "[repository URL]"
+repository-code: "https://github.com/linyidan-404/money-carrier-paper"
 keywords:
   - fiat money
   - confidence anchor
