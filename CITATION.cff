@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you cite this work, please use the metadata below."
+title: "The Forms of Money, the Foundations of Its Existence, and the Principles of Institutional Design"
+abstract: "Money is a carrier of value exchange; it takes three forms separated by redeemability at a fixed proportion; fiat money's only anchor is confidence, a networked collective belief that is slow to build and quick to lose."
+authors:
+  - family-names: "[Family name]"
+    given-names: "[Given name]"
+    affiliation: "[Affiliation]"
+version: "1.0"
+date-released: "2026-11-28"
+license: "other"
+license-url: "LICENSE"
+repository-code: "[repository URL]"
+keywords:
+  - fiat money
+  - confidence anchor
+  - value exchange
+  - monetary foundation
+  - institutional design
